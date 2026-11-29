@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No deploy command found in candidate files; README.rst only links to external documentation.",
+      "Target deployment environment is not specified.",
+      "Credential acquisition method is not specified.",
+      "No verification command found.",
+      "No rollback command found."
+    ]
+  },
+  "it": {
+    "command": "",
+    "guide": "",
+    "success_criteria": "",
+    "readiness": "pending",
+    "gaps": [
+      "No integration test command found in candidate files; README.rst only references CONTRIBUTING.rst and HACKING.rst without concrete commands.",
+      "Acceptance criteria are not specified."
+    ]
+  }
+}
