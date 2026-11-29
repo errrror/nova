@@ -1,0 +1,1387 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T20:35:00Z",
+  "commitHash": "92851c2895d3f722b113d23e827f49e13e14115f",
+  "branch": "chore/wally-init-20261129-c62750",
+  "mode": "full",
+  "pageCount": 39,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "pageOrder": [
+    "INDEX.md",
+    "architecture/api-service.md",
+    "architecture/async-job-worker.md",
+    "architecture/core-engine.md",
+    "architecture/data-and-adapter.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/ui-and-cli.md",
+    "business/domain-models/index.md",
+    "business/domain-models/instance.md",
+    "business/domain-models/migration.md",
+    "business/domain-models/resource-provider.md",
+    "business/index.md",
+    "business/instance-lifecycle.md",
+    "business/scheduling.md",
+    "contracts/api-reference.md",
+    "contracts/api/compute.md",
+    "contracts/api/other-apis.md",
+    "contracts/configuration.md",
+    "contracts/error-codes.md",
+    "integrations/downstream/cells.md",
+    "integrations/downstream/cinder.md",
+    "integrations/downstream/glance.md",
+    "integrations/downstream/keystone.md",
+    "integrations/downstream/mysql.md",
+    "integrations/downstream/neutron.md",
+    "integrations/downstream/placement.md",
+    "integrations/downstream/rabbitmq.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "operations/boundary.md",
+    "operations/deployment-and-runtime.md",
+    "operations/dev-and-test.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/runbook-and-observability.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "overview/system-architecture.md"
+  ],
+  "fileToDocs": {
+    "nova/service.py": [
+      "architecture/api-service.md",
+      "architecture/async-job-worker.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "contracts/api-reference.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/cmd/api.py": [
+      "architecture/api-service.md",
+      "architecture/ui-and-cli.md",
+      "contracts/api-reference.md",
+      "operations/deployment-and-runtime.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/api/auth.py": [
+      "architecture/api-service.md",
+      "contracts/api-reference.md",
+      "contracts/api/compute.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/keystone.md",
+      "integrations/index.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/api/openstack/compute/routes.py": [
+      "architecture/api-service.md",
+      "contracts/api-reference.md",
+      "contracts/api/compute.md"
+    ],
+    "nova/api/openstack/compute/servers.py": [
+      "architecture/api-service.md",
+      "contracts/api-reference.md",
+      "contracts/api/compute.md",
+      "overview/callchain-panorama.md"
+    ],
+    "nova/compute/api.py": [
+      "architecture/api-service.md",
+      "architecture/core-engine.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/instance-lifecycle.md",
+      "contracts/api/compute.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/conductor/rpcapi.py": [
+      "architecture/api-service.md",
+      "architecture/async-job-worker.md",
+      "architecture/data-and-adapter.md",
+      "contracts/api-reference.md",
+      "contracts/api/compute.md",
+      "contracts/api/other-apis.md"
+    ],
+    "nova/rpc.py": [
+      "architecture/async-job-worker.md",
+      "architecture/data-and-adapter.md",
+      "architecture/module-dep-matrix.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/rabbitmq.md",
+      "integrations/index.md",
+      "operations/boundary.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/conductor/api.py": [
+      "architecture/async-job-worker.md",
+      "architecture/data-and-adapter.md",
+      "architecture/module-dep-matrix.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/conductor/manager.py": [
+      "architecture/async-job-worker.md",
+      "architecture/data-and-adapter.md",
+      "overview/callchain-panorama.md"
+    ],
+    "nova/cells/manager.py": [
+      "architecture/async-job-worker.md",
+      "business/index.md",
+      "contracts/api/other-apis.md",
+      "integrations/downstream/cells.md",
+      "integrations/index.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "nova/scheduler/manager.py": [
+      "architecture/async-job-worker.md",
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/resource-provider.md",
+      "business/index.md",
+      "business/scheduling.md",
+      "contracts/api/other-apis.md",
+      "integrations/downstream/placement.md",
+      "integrations/downstream/rabbitmq.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/compute/manager.py": [
+      "architecture/async-job-worker.md",
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/migration.md",
+      "business/index.md",
+      "business/instance-lifecycle.md",
+      "integrations/downstream/rabbitmq.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/compute/rpcapi.py": [
+      "architecture/async-job-worker.md",
+      "architecture/core-engine.md",
+      "business/instance-lifecycle.md",
+      "contracts/api-reference.md",
+      "contracts/api/other-apis.md",
+      "integrations/downstream/rabbitmq.md",
+      "overview/callchain-panorama.md"
+    ],
+    "nova/compute/task_states.py": [
+      "architecture/async-job-worker.md",
+      "architecture/core-engine.md",
+      "business/domain-models/instance.md",
+      "business/index.md",
+      "business/instance-lifecycle.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md"
+    ],
+    "nova/compute/resource_tracker.py": [
+      "architecture/core-engine.md",
+      "business/domain-models/resource-provider.md"
+    ],
+    "nova/compute/claims.py": [
+      "architecture/core-engine.md"
+    ],
+    "nova/scheduler/filter_scheduler.py": [
+      "architecture/core-engine.md",
+      "business/domain-models/resource-provider.md",
+      "business/scheduling.md",
+      "overview/callchain-panorama.md"
+    ],
+    "nova/virt/driver.py": [
+      "architecture/core-engine.md"
+    ],
+    "nova/virt/libvirt/driver.py": [
+      "architecture/core-engine.md",
+      "overview/callchain-panorama.md"
+    ],
+    "nova/db/sqlalchemy/api.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/domain-models/instance.md",
+      "business/domain-models/migration.md",
+      "integrations/downstream/mysql.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/db/sqlalchemy/models.py": [
+      "architecture/data-and-adapter.md",
+      "business/domain-models/index.md",
+      "business/domain-models/instance.md",
+      "business/domain-models/migration.md",
+      "business/domain-models/resource-provider.md",
+      "integrations/downstream/mysql.md"
+    ],
+    "nova/objects/base.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/domain-models/instance.md",
+      "business/domain-models/migration.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/objects/instance.py": [
+      "architecture/data-and-adapter.md",
+      "business/domain-models/index.md",
+      "business/domain-models/instance.md",
+      "integrations/downstream/mysql.md",
+      "overview/glossary.md"
+    ],
+    "nova/cmd/compute.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/ui-and-cli.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/system-architecture.md"
+    ],
+    "nova/test.py": [
+      "architecture/data-and-adapter.md"
+    ],
+    "nova/cmd/manage.py": [
+      "architecture/index.md",
+      "architecture/ui-and-cli.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "nova/cmd/common.py": [
+      "architecture/ui-and-cli.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "nova/cmd/status.py": [
+      "architecture/ui-and-cli.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "nova/cmd/policy_check.py": [
+      "architecture/ui-and-cli.md"
+    ],
+    "nova/objects/migration.py": [
+      "business/domain-models/index.md",
+      "business/domain-models/migration.md"
+    ],
+    "nova/objects/resource_provider.py": [
+      "business/domain-models/index.md",
+      "business/domain-models/resource-provider.md",
+      "business/scheduling.md",
+      "integrations/downstream/placement.md",
+      "overview/glossary.md"
+    ],
+    "nova/objects/request_spec.py": [
+      "business/domain-models/index.md",
+      "business/scheduling.md",
+      "overview/glossary.md"
+    ],
+    "nova/objects/fields.py": [
+      "business/domain-models/instance.md",
+      "business/domain-models/migration.md",
+      "business/domain-models/resource-provider.md"
+    ],
+    "nova/compute/vm_states.py": [
+      "business/domain-models/instance.md",
+      "business/instance-lifecycle.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md"
+    ],
+    "nova/quota.py": [
+      "business/index.md",
+      "business/instance-lifecycle.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md"
+    ],
+    "nova/compute/instance_actions.py": [
+      "business/instance-lifecycle.md"
+    ],
+    "nova/scheduler/host_manager.py": [
+      "business/scheduling.md"
+    ],
+    "nova/api/openstack/wsgi.py": [
+      "contracts/api-reference.md",
+      "contracts/api/compute.md",
+      "contracts/error-codes.md"
+    ],
+    "nova/api/openstack/wsgi_app.py": [
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "operations/boundary.md"
+    ],
+    "nova/scheduler/rpcapi.py": [
+      "contracts/api-reference.md",
+      "contracts/api/other-apis.md"
+    ],
+    "nova/cells/rpcapi.py": [
+      "contracts/api-reference.md",
+      "contracts/api/other-apis.md",
+      "integrations/downstream/cells.md"
+    ],
+    "nova/api/ec2/cloud.py": [
+      "contracts/api/other-apis.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "nova/api/metadata/handler.py": [
+      "contracts/api/other-apis.md"
+    ],
+    "nova/api/metadata/base.py": [
+      "contracts/api/other-apis.md"
+    ],
+    "nova/api/openstack/placement/handlers/root.py": [
+      "contracts/api/other-apis.md"
+    ],
+    "nova/api/openstack/placement/handlers/resource_provider.py": [
+      "contracts/api/other-apis.md",
+      "integrations/downstream/placement.md"
+    ],
+    "nova/api/openstack/placement/handlers/allocation.py": [
+      "contracts/api/other-apis.md",
+      "integrations/downstream/placement.md"
+    ],
+    "nova/api/openstack/placement/handlers/allocation_candidate.py": [
+      "contracts/api/other-apis.md",
+      "integrations/downstream/placement.md"
+    ],
+    "nova/api/openstack/placement/handlers/inventory.py": [
+      "contracts/api/other-apis.md",
+      "integrations/downstream/placement.md"
+    ],
+    "nova/api/openstack/placement/handlers/resource_class.py": [
+      "contracts/api/other-apis.md"
+    ],
+    "nova/api/openstack/placement/handlers/trait.py": [
+      "contracts/api/other-apis.md"
+    ],
+    "nova/api/openstack/placement/handlers/usage.py": [
+      "contracts/api/other-apis.md"
+    ],
+    "nova/api/openstack/placement/handlers/aggregate.py": [
+      "contracts/api/other-apis.md"
+    ],
+    "nova/conf/opts.py": [
+      "contracts/configuration.md",
+      "operations/boundary.md"
+    ],
+    "nova/conf/api.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/keystone.md"
+    ],
+    "nova/conf/paths.py": [
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "nova/conf/compute.py": [
+      "contracts/configuration.md"
+    ],
+    "nova/conf/database.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/mysql.md"
+    ],
+    "nova/conf/glance.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/glance.md"
+    ],
+    "nova/conf/cinder.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/cinder.md"
+    ],
+    "nova/conf/neutron.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/neutron.md"
+    ],
+    "nova/conf/placement.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/placement.md"
+    ],
+    "nova/conf/cells.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/cells.md"
+    ],
+    "nova/conf/scheduler.py": [
+      "contracts/configuration.md"
+    ],
+    "nova/conf/notifications.py": [
+      "contracts/configuration.md"
+    ],
+    "nova/conf/libvirt.py": [
+      "contracts/configuration.md"
+    ],
+    "nova/conf/quota.py": [
+      "contracts/configuration.md"
+    ],
+    "nova/conf/workarounds.py": [
+      "contracts/configuration.md"
+    ],
+    "nova/config.py": [
+      "contracts/configuration.md"
+    ],
+    "nova/common/config.py": [
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "etc/nova/api-paste.ini": [
+      "contracts/configuration.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "nova/exception.py": [
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "nova/network/neutronv2/api.py": [
+      "contracts/error-codes.md",
+      "integrations/downstream/neutron.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md"
+    ],
+    "nova/image/glance.py": [
+      "contracts/error-codes.md",
+      "integrations/downstream/glance.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md"
+    ],
+    "nova/volume/cinder.py": [
+      "contracts/error-codes.md",
+      "integrations/downstream/cinder.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md"
+    ],
+    "nova/cells/messaging.py": [
+      "integrations/downstream/cells.md"
+    ],
+    "nova/context.py": [
+      "integrations/downstream/keystone.md",
+      "integrations/downstream/rabbitmq.md",
+      "overview/business-architecture.md"
+    ],
+    "nova/service_auth.py": [
+      "integrations/downstream/keystone.md"
+    ],
+    "nova/api/openstack/compute/wsgi.py": [
+      "integrations/downstream/keystone.md"
+    ],
+    "nova/scheduler/client/report.py": [
+      "integrations/downstream/placement.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md"
+    ],
+    "nova/wsgi.py": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "etc/nova/rootwrap.conf": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "nova/tests/unit/test_service.py": [
+      "operations/dev-and-test.md"
+    ],
+    "nova/tests/unit/compute/test_compute.py": [
+      "operations/dev-and-test.md"
+    ],
+    "nova/tests/unit/scheduler/test_scheduler.py": [
+      "operations/dev-and-test.md"
+    ],
+    "nova/tests/unit/db/test_db_api.py": [
+      "operations/dev-and-test.md"
+    ],
+    "nova/manager.py": [
+      "operations/runbook-and-observability.md"
+    ],
+    "nova/policy.py": [
+      "overview/business-architecture.md"
+    ]
+  },
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "architecture/api-service.md",
+      "sourcePaths": [
+        "setup.cfg",
+        "nova/service.py",
+        "nova/cmd/api.py",
+        "nova/api/auth.py",
+        "nova/api/openstack/compute/routes.py",
+        "nova/api/openstack/compute/servers.py",
+        "nova/compute/api.py",
+        "nova/conductor/rpcapi.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "contracts/api/compute.md",
+        "contracts/api/other-apis.md",
+        "business/instance-lifecycle.md",
+        "integrations/downstream/keystone.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "architecture/async-job-worker.md",
+      "sourcePaths": [
+        "nova/service.py",
+        "nova/rpc.py",
+        "nova/conductor/api.py",
+        "nova/conductor/rpcapi.py",
+        "nova/conductor/manager.py",
+        "nova/cells/manager.py",
+        "nova/scheduler/manager.py",
+        "nova/compute/manager.py",
+        "nova/compute/rpcapi.py",
+        "nova/compute/task_states.py"
+      ],
+      "dependsOn": [
+        "business/instance-lifecycle.md",
+        "integrations/downstream/rabbitmq.md",
+        "integrations/downstream/cells.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "architecture/api-service.md",
+        "architecture/core-engine.md"
+      ]
+    },
+    {
+      "page": "architecture/core-engine.md",
+      "sourcePaths": [
+        "nova/compute/api.py",
+        "nova/compute/manager.py",
+        "nova/compute/rpcapi.py",
+        "nova/compute/resource_tracker.py",
+        "nova/compute/claims.py",
+        "nova/compute/task_states.py",
+        "nova/scheduler/manager.py",
+        "nova/scheduler/filter_scheduler.py",
+        "nova/virt/driver.py",
+        "nova/virt/libvirt/driver.py"
+      ],
+      "dependsOn": [
+        "business/instance-lifecycle.md",
+        "business/scheduling.md",
+        "business/domain-models/resource-provider.md",
+        "integrations/downstream/placement.md",
+        "integrations/downstream/neutron.md"
+      ],
+      "usedBy": [
+        "architecture/api-service.md",
+        "architecture/async-job-worker.md"
+      ]
+    },
+    {
+      "page": "architecture/data-and-adapter.md",
+      "sourcePaths": [
+        "nova/db/sqlalchemy/api.py",
+        "nova/db/sqlalchemy/models.py",
+        "nova/objects/base.py",
+        "nova/objects/instance.py",
+        "nova/conductor/api.py",
+        "nova/conductor/rpcapi.py",
+        "nova/conductor/manager.py",
+        "nova/cmd/compute.py",
+        "nova/rpc.py",
+        "nova/test.py"
+      ],
+      "dependsOn": [
+        "integrations/downstream/mysql.md",
+        "integrations/downstream/rabbitmq.md",
+        "business/domain-models/index.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "architecture/core-engine.md",
+        "architecture/async-job-worker.md"
+      ]
+    },
+    {
+      "page": "architecture/index.md",
+      "sourcePaths": [
+        "setup.cfg",
+        "nova/service.py",
+        "nova/compute/manager.py",
+        "nova/scheduler/manager.py",
+        "nova/db/sqlalchemy/api.py",
+        "nova/objects/base.py",
+        "nova/cmd/manage.py"
+      ],
+      "dependsOn": [
+        "architecture/module-dep-matrix.md",
+        "architecture/api-service.md",
+        "architecture/async-job-worker.md",
+        "architecture/core-engine.md",
+        "architecture/data-and-adapter.md",
+        "architecture/ui-and-cli.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "architecture/module-dep-matrix.md",
+      "sourcePaths": [
+        "nova/service.py",
+        "nova/compute/api.py",
+        "nova/compute/manager.py",
+        "nova/conductor/api.py",
+        "nova/scheduler/manager.py",
+        "nova/objects/base.py",
+        "nova/db/sqlalchemy/api.py",
+        "nova/rpc.py",
+        "setup.cfg"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md",
+        "architecture/data-and-adapter.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "architecture/index.md"
+      ]
+    },
+    {
+      "page": "architecture/ui-and-cli.md",
+      "sourcePaths": [
+        "setup.cfg",
+        "nova/cmd/manage.py",
+        "nova/cmd/common.py",
+        "nova/cmd/status.py",
+        "nova/cmd/policy_check.py",
+        "nova/cmd/api.py",
+        "nova/cmd/compute.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "contracts/configuration.md",
+        "operations/deployment-and-runtime.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/index.md",
+      "sourcePaths": [
+        "nova/objects/base.py",
+        "nova/objects/instance.py",
+        "nova/objects/migration.py",
+        "nova/objects/resource_provider.py",
+        "nova/objects/request_spec.py",
+        "nova/db/sqlalchemy/models.py",
+        "nova/db/sqlalchemy/api.py"
+      ],
+      "dependsOn": [
+        "business/domain-models/instance.md",
+        "business/domain-models/migration.md",
+        "business/domain-models/resource-provider.md",
+        "architecture/data-and-adapter.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/instance.md",
+      "sourcePaths": [
+        "nova/objects/instance.py",
+        "nova/objects/base.py",
+        "nova/db/sqlalchemy/api.py",
+        "nova/db/sqlalchemy/models.py",
+        "nova/objects/fields.py",
+        "nova/compute/vm_states.py",
+        "nova/compute/task_states.py"
+      ],
+      "dependsOn": [
+        "business/instance-lifecycle.md",
+        "business/domain-models/index.md",
+        "architecture/data-and-adapter.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/migration.md",
+      "sourcePaths": [
+        "nova/objects/migration.py",
+        "nova/db/sqlalchemy/api.py",
+        "nova/db/sqlalchemy/models.py",
+        "nova/compute/manager.py",
+        "nova/objects/base.py",
+        "nova/objects/fields.py"
+      ],
+      "dependsOn": [
+        "business/instance-lifecycle.md",
+        "business/domain-models/index.md",
+        "architecture/data-and-adapter.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/resource-provider.md",
+      "sourcePaths": [
+        "nova/objects/resource_provider.py",
+        "nova/objects/fields.py",
+        "nova/db/sqlalchemy/models.py",
+        "nova/scheduler/manager.py",
+        "nova/scheduler/filter_scheduler.py",
+        "nova/compute/resource_tracker.py"
+      ],
+      "dependsOn": [
+        "business/scheduling.md",
+        "business/instance-lifecycle.md",
+        "business/domain-models/index.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "business/index.md",
+      "sourcePaths": [
+        "nova/compute/api.py",
+        "nova/compute/manager.py",
+        "nova/scheduler/manager.py",
+        "nova/quota.py",
+        "nova/cells/manager.py",
+        "nova/compute/task_states.py"
+      ],
+      "dependsOn": [
+        "business/instance-lifecycle.md",
+        "business/scheduling.md",
+        "business/domain-models/index.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/business-architecture.md"
+      ]
+    },
+    {
+      "page": "business/instance-lifecycle.md",
+      "sourcePaths": [
+        "nova/compute/api.py",
+        "nova/compute/manager.py",
+        "nova/compute/rpcapi.py",
+        "nova/compute/task_states.py",
+        "nova/compute/vm_states.py",
+        "nova/compute/instance_actions.py",
+        "nova/quota.py"
+      ],
+      "dependsOn": [
+        "business/domain-models/instance.md",
+        "business/domain-models/migration.md",
+        "business/domain-models/resource-provider.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "contracts/api-reference.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "business/scheduling.md",
+      "sourcePaths": [
+        "nova/scheduler/manager.py",
+        "nova/scheduler/filter_scheduler.py",
+        "nova/scheduler/host_manager.py",
+        "nova/objects/request_spec.py",
+        "nova/scheduler/filters",
+        "nova/scheduler/weights",
+        "setup.cfg",
+        "nova/objects/resource_provider.py"
+      ],
+      "dependsOn": [
+        "business/domain-models/resource-provider.md",
+        "integrations/downstream/placement.md",
+        "business/instance-lifecycle.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "architecture/core-engine.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "contracts/api-reference.md",
+      "sourcePaths": [
+        "setup.cfg",
+        "nova/api/openstack/compute/routes.py",
+        "nova/api/openstack/compute/servers.py",
+        "nova/api/auth.py",
+        "nova/api/openstack/wsgi.py",
+        "nova/api/openstack/wsgi_app.py",
+        "nova/compute/rpcapi.py",
+        "nova/conductor/rpcapi.py",
+        "nova/scheduler/rpcapi.py",
+        "nova/cells/rpcapi.py",
+        "nova/cmd/api.py",
+        "nova/service.py"
+      ],
+      "dependsOn": [
+        "contracts/api/compute.md",
+        "contracts/api/other-apis.md",
+        "contracts/error-codes.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md",
+        "architecture/api-service.md"
+      ]
+    },
+    {
+      "page": "contracts/api/compute.md",
+      "sourcePaths": [
+        "nova/api/openstack/compute/routes.py",
+        "nova/api/openstack/compute/servers.py",
+        "nova/api/openstack/wsgi.py",
+        "nova/api/auth.py",
+        "nova/compute/api.py",
+        "nova/conductor/rpcapi.py"
+      ],
+      "dependsOn": [
+        "contracts/error-codes.md",
+        "integrations/topology-and-mapping.md",
+        "business/instance-lifecycle.md"
+      ],
+      "usedBy": [
+        "contracts/api-reference.md",
+        "architecture/api-service.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "contracts/api/other-apis.md",
+      "sourcePaths": [
+        "setup.cfg",
+        "nova/api/ec2/cloud.py",
+        "nova/api/metadata/handler.py",
+        "nova/api/metadata/base.py",
+        "nova/api/openstack/placement/handlers/root.py",
+        "nova/api/openstack/placement/handlers/resource_provider.py",
+        "nova/api/openstack/placement/handlers/allocation.py",
+        "nova/api/openstack/placement/handlers/allocation_candidate.py",
+        "nova/api/openstack/placement/handlers/inventory.py",
+        "nova/api/openstack/placement/handlers/resource_class.py",
+        "nova/api/openstack/placement/handlers/trait.py",
+        "nova/api/openstack/placement/handlers/usage.py",
+        "nova/api/openstack/placement/handlers/aggregate.py",
+        "nova/compute/rpcapi.py",
+        "nova/conductor/rpcapi.py",
+        "nova/scheduler/rpcapi.py",
+        "nova/cells/rpcapi.py",
+        "nova/cells/manager.py",
+        "nova/scheduler/manager.py"
+      ],
+      "dependsOn": [
+        "contracts/error-codes.md",
+        "integrations/downstream/placement.md",
+        "integrations/downstream/rabbitmq.md"
+      ],
+      "usedBy": [
+        "contracts/api-reference.md",
+        "architecture/async-job-worker.md"
+      ]
+    },
+    {
+      "page": "contracts/configuration.md",
+      "sourcePaths": [
+        "nova/conf/opts.py",
+        "nova/conf/api.py",
+        "nova/conf/paths.py",
+        "nova/conf/compute.py",
+        "nova/conf/database.py",
+        "nova/conf/glance.py",
+        "nova/conf/cinder.py",
+        "nova/conf/neutron.py",
+        "nova/conf/placement.py",
+        "nova/conf/cells.py",
+        "nova/conf/scheduler.py",
+        "nova/conf/notifications.py",
+        "nova/conf/libvirt.py",
+        "nova/conf/quota.py",
+        "nova/conf/workarounds.py",
+        "nova/config.py",
+        "nova/common/config.py",
+        "nova/api/openstack/wsgi_app.py",
+        "setup.cfg",
+        "etc/nova/api-paste.ini"
+      ],
+      "dependsOn": [
+        "operations/deployment-and-runtime.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md",
+        "architecture/api-service.md"
+      ]
+    },
+    {
+      "page": "contracts/error-codes.md",
+      "sourcePaths": [
+        "nova/exception.py",
+        "nova/api/openstack/wsgi.py",
+        "nova/api/auth.py",
+        "nova/network/neutronv2/api.py",
+        "nova/image/glance.py",
+        "nova/volume/cinder.py",
+        "nova/rpc.py"
+      ],
+      "dependsOn": [
+        "operations/runbook-and-observability.md",
+        "contracts/api/compute.md"
+      ],
+      "usedBy": [
+        "contracts/api-reference.md",
+        "integrations/index.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/cells.md",
+      "sourcePaths": [
+        "nova/cells/manager.py",
+        "nova/cells/rpcapi.py",
+        "nova/cells/messaging.py",
+        "nova/conf/cells.py"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/cinder.md",
+      "sourcePaths": [
+        "nova/volume/cinder.py",
+        "nova/conf/cinder.py"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "business/instance-lifecycle.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/glance.md",
+      "sourcePaths": [
+        "nova/image/glance.py",
+        "nova/conf/glance.py"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "business/domain-models/instance.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/keystone.md",
+      "sourcePaths": [
+        "nova/api/auth.py",
+        "nova/conf/api.py",
+        "nova/context.py",
+        "nova/service_auth.py",
+        "nova/api/openstack/compute/wsgi.py"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "architecture/api-service.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/mysql.md",
+      "sourcePaths": [
+        "nova/db/sqlalchemy/api.py",
+        "nova/db/sqlalchemy/models.py",
+        "nova/conf/database.py",
+        "nova/objects/instance.py"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "architecture/data-and-adapter.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/neutron.md",
+      "sourcePaths": [
+        "nova/network/neutronv2/api.py",
+        "nova/conf/neutron.py"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "business/instance-lifecycle.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/placement.md",
+      "sourcePaths": [
+        "nova/api/openstack/placement/handlers/resource_provider.py",
+        "nova/api/openstack/placement/handlers/allocation.py",
+        "nova/api/openstack/placement/handlers/allocation_candidate.py",
+        "nova/api/openstack/placement/handlers/inventory.py",
+        "nova/scheduler/client/report.py",
+        "nova/scheduler/manager.py",
+        "nova/objects/resource_provider.py",
+        "nova/conf/placement.py"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "business/scheduling.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/rabbitmq.md",
+      "sourcePaths": [
+        "nova/rpc.py",
+        "nova/compute/rpcapi.py",
+        "nova/compute/manager.py",
+        "nova/scheduler/manager.py",
+        "nova/context.py"
+      ],
+      "dependsOn": [],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "architecture/async-job-worker.md"
+      ]
+    },
+    {
+      "page": "integrations/index.md",
+      "sourcePaths": [
+        "nova/rpc.py",
+        "nova/compute/api.py",
+        "nova/compute/manager.py",
+        "nova/scheduler/manager.py",
+        "nova/api/auth.py",
+        "nova/image/glance.py",
+        "nova/volume/cinder.py",
+        "nova/network/neutronv2/api.py",
+        "nova/cells/manager.py"
+      ],
+      "dependsOn": [
+        "integrations/topology-and-mapping.md",
+        "integrations/downstream/mysql.md",
+        "integrations/downstream/rabbitmq.md",
+        "integrations/downstream/keystone.md",
+        "integrations/downstream/glance.md",
+        "integrations/downstream/cinder.md",
+        "integrations/downstream/neutron.md",
+        "integrations/downstream/cells.md",
+        "integrations/downstream/placement.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "nova/compute/api.py",
+        "nova/compute/manager.py",
+        "nova/scheduler/manager.py",
+        "nova/network/neutronv2/api.py",
+        "nova/image/glance.py",
+        "nova/volume/cinder.py",
+        "nova/scheduler/client/report.py"
+      ],
+      "dependsOn": [
+        "integrations/downstream/mysql.md",
+        "integrations/downstream/rabbitmq.md",
+        "integrations/downstream/keystone.md",
+        "integrations/downstream/glance.md",
+        "integrations/downstream/cinder.md",
+        "integrations/downstream/neutron.md",
+        "integrations/downstream/cells.md",
+        "integrations/downstream/placement.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/callchain-panorama.md",
+        "overview/business-architecture.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "operations/boundary.md",
+      "sourcePaths": [
+        "setup.cfg",
+        "nova/conf/opts.py",
+        "nova/api/ec2/cloud.py",
+        "nova/api/openstack/wsgi_app.py",
+        "nova/network/neutronv2/api.py",
+        "nova/image/glance.py",
+        "nova/volume/cinder.py",
+        "nova/scheduler/client/report.py",
+        "nova/rpc.py",
+        "etc/nova/api-paste.ini"
+      ],
+      "dependsOn": [
+        "operations/pitfalls-and-adr.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "operations/deployment-and-runtime.md",
+      "sourcePaths": [
+        "setup.cfg",
+        "nova/service.py",
+        "nova/cmd/api.py",
+        "nova/cmd/compute.py",
+        "nova/cmd/common.py",
+        "nova/wsgi.py",
+        "nova/conf/paths.py",
+        "etc/nova/api-paste.ini",
+        "etc/nova/rootwrap.conf",
+        "etc/nova/rootwrap.d",
+        "nova/common/config.py"
+      ],
+      "dependsOn": [
+        "operations/runbook-and-observability.md",
+        "operations/boundary.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "contracts/configuration.md",
+        "architecture/api-service.md"
+      ]
+    },
+    {
+      "page": "operations/dev-and-test.md",
+      "sourcePaths": [
+        "tox.ini",
+        "setup.cfg",
+        ".testr.conf",
+        "test-requirements.txt",
+        "requirements.txt",
+        "tests-py3.txt",
+        "tests-functional-py3.txt",
+        "HACKING.rst",
+        "CONTRIBUTING.rst",
+        "nova/tests/unit/test_service.py",
+        "nova/tests/unit/compute/test_compute.py",
+        "nova/tests/unit/scheduler/test_scheduler.py",
+        "nova/tests/unit/db/test_db_api.py"
+      ],
+      "dependsOn": [
+        "operations/deployment-and-runtime.md",
+        "contracts/api/compute.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "operations/pitfalls-and-adr.md",
+      "sourcePaths": [
+        "nova/service.py",
+        "nova/api/auth.py",
+        "nova/cmd/compute.py",
+        "nova/cmd/common.py",
+        "nova/compute/manager.py",
+        "nova/db/sqlalchemy/api.py",
+        "nova/cells/manager.py",
+        "nova/objects/base.py",
+        "nova/api/ec2/cloud.py",
+        "nova/CA",
+        "nova/locale",
+        "nova/virt",
+        "etc/nova/api-paste.ini"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "operations/boundary.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "operations/runbook-and-observability.md",
+      "sourcePaths": [
+        "nova/service.py",
+        "nova/rpc.py",
+        "nova/manager.py",
+        "nova/compute/manager.py",
+        "nova/cmd/status.py",
+        "nova/cmd/manage.py",
+        "nova/tests/functional",
+        "nova/exception.py"
+      ],
+      "dependsOn": [
+        "operations/boundary.md",
+        "operations/pitfalls-and-adr.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "overview/business-architecture.md",
+      "sourcePaths": [
+        "nova/compute/api.py",
+        "nova/compute/manager.py",
+        "nova/scheduler/manager.py",
+        "nova/quota.py",
+        "nova/context.py",
+        "nova/policy.py",
+        "nova/compute/task_states.py",
+        "nova/compute/vm_states.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "business/instance-lifecycle.md",
+        "business/scheduling.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "overview/callchain-panorama.md",
+      "sourcePaths": [
+        "nova/api/openstack/compute/servers.py",
+        "nova/compute/api.py",
+        "nova/conductor/api.py",
+        "nova/conductor/manager.py",
+        "nova/scheduler/manager.py",
+        "nova/scheduler/filter_scheduler.py",
+        "nova/compute/manager.py",
+        "nova/compute/rpcapi.py",
+        "nova/virt/libvirt/driver.py",
+        "nova/rpc.py",
+        "nova/service.py"
+      ],
+      "dependsOn": [
+        "business/instance-lifecycle.md",
+        "business/scheduling.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "overview/glossary.md",
+      "sourcePaths": [
+        "nova/objects/instance.py",
+        "nova/objects/request_spec.py",
+        "nova/objects/base.py",
+        "nova/compute/task_states.py",
+        "nova/compute/vm_states.py",
+        "nova/quota.py",
+        "nova/objects/resource_provider.py"
+      ],
+      "dependsOn": [
+        "business/domain-models/index.md",
+        "overview/business-architecture.md"
+      ],
+      "usedBy": [
+        "INDEX.md"
+      ]
+    },
+    {
+      "page": "overview/system-architecture.md",
+      "sourcePaths": [
+        "nova/service.py",
+        "nova/rpc.py",
+        "nova/cmd/api.py",
+        "nova/cmd/compute.py",
+        "nova/api/auth.py",
+        "nova/compute/api.py",
+        "nova/compute/manager.py",
+        "nova/conductor/api.py",
+        "nova/scheduler/manager.py",
+        "nova/objects/base.py",
+        "nova/db/sqlalchemy/api.py"
+      ],
+      "dependsOn": [
+        "overview/business-architecture.md",
+        "overview/callchain-panorama.md",
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "INDEX.md"
+      ]
+    }
+  ],
+  "externalReferencePages": [
+    "apis/_template.md",
+    "apis/index.md",
+    "devops/env.md",
+    "devops/test-env-deploy.md",
+    "integration_test/integration_test.md",
+    "sqls/README.md",
+    "unittest/unittest.md"
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "placeholderHits": 0,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
